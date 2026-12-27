@@ -2,7 +2,7 @@
    It draws an SVG in the element with that id. Point at a curve to read the nearest value. */
 function plot(id, { x, y, curves, legend = "top left" }) {
   const box = document.getElementById(id);
-  const W = Math.max(320, Math.min(620, box.clientWidth)), H = 340;
+  const W = Math.max(320, Math.min(760, box.clientWidth)), H = W > 600 ? 420 : 340;
   const left = 56, right = W - 20, top = 12, bottom = H - 48;
   const [xLabel, x0, x1, xStep] = x, [yLabel, y0, y1, yStep] = y;
   const X = (v) => left + (v - x0) / (x1 - x0) * (right - left);

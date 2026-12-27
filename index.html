@@ -11,14 +11,14 @@
   <meta property="og:url" content="https://alessio-paradisi.github.io/">
   <meta property="og:image" content="https://alessio-paradisi.github.io/assets/og-card.png">
   <link rel="icon" href="assets/favicon.svg?v=3" type="image/svg+xml">
-  <link rel="stylesheet" href="assets/style.css?v=202612261110">
+  <link rel="stylesheet" href="assets/style.css?v=202612271041">
   <script>
     // old addresses such as /#p/nsmatter (used in the CV) open the new pages
     const old = location.hash.match(/^#p\/(nsmatter|thesis|scalar|circle|ising|running)$/);
     if (old) location.replace(old[1] + ".html");
   </script>
 </head>
-<body>
+<body class="home">
 <nav><div>
   <a href="index.html">Home</a>
   <span><a href="index.html#projects">Projects</a> <a href="assets/Alessio_Paradisi_CV.pdf?v=3">CV</a> <a href="https://github.com/Alessio-Paradisi">GitHub</a></span>
@@ -40,7 +40,7 @@
         <p>The equation of state of neutron matter, computed with local chiral interactions, and the neutron stars that follow from it.</p>
         <p class="details">Article in preparation.</p>
       </div>
-      <a href="nsmatter.html"><img src="assets/fig/walker-small.gif" width="200" height="200" alt="Animation of 14 neutrons with their spins moving in a periodic box"></a>
+      <a href="nsmatter.html"><img src="assets/fig/walker-small.gif" width="280" height="280" alt="Animation of 14 neutrons with their spins moving in a periodic box"></a>
     </li>
     <li class="main">
       <span>[2]</span>
@@ -50,16 +50,16 @@
         <p>Can neutron-star matter become ferromagnetic? A Brueckner–Hartree–Fock calculation of neutron matter at different spin polarizations.</p>
         <p class="details">Article extending this work in preparation.</p>
       </div>
-      <a href="thesis.html"><img src="assets/fig/thesis-energy.svg" width="200" height="200" alt="Energy per particle against density for four spin polarizations"></a>
+      <a href="thesis.html"><img src="assets/fig/thesis-energy.svg" width="280" height="280" alt="Energy per particle against density for four spin polarizations"></a>
     </li>
   </ol>
 
   <h2>Smaller projects</h2>
   <ol class="projects">
-    <li><span>[3]</span><div><a href="scalar.html">Thermodynamics of a free scalar field in 1+1 dimensions</a> <span class="details">(2026)</span></div></li>
-    <li><span>[4]</span><div><a href="circle.html">Topology of a quantum particle on a circle</a> <span class="details">(2025)</span></div></li>
-    <li><span>[5]</span><div><a href="ising.html">Critical properties of the 2D Ising model</a> <span class="details">(2025)</span></div></li>
-    <li><span>[6]</span><div><a href="running.html">Running couplings in QED and QCD</a> <span class="details">(2025)</span></div></li>
+    <li><span>[3]</span><div><a href="scalar.html">Thermodynamics of a free scalar field in 1+1 dimensions</a> <span class="details">(2026)</span><p>A lattice simulation of the energy density and pressure of a field, compared with the exact result.</p></div></li>
+    <li><span>[4]</span><div><a href="circle.html">Topology of a quantum particle on a circle</a> <span class="details">(2025)</span><p>How often the paths of a quantum particle wind around a circle, from a path-integral simulation.</p></div></li>
+    <li><span>[5]</span><div><a href="ising.html">Critical properties of the 2D Ising model</a> <span class="details">(2025)</span><p>The phase transition of a simple magnet, with a live simulation to play with.</p></div></li>
+    <li><span>[6]</span><div><a href="running.html">Running couplings in QED and QCD</a> <span class="details">(2025)</span><p>Why the strength of the electromagnetic and strong forces depends on the energy.</p></div></li>
   </ol>
 </main>
 
