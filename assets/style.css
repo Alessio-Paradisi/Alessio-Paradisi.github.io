@@ -4,6 +4,8 @@ body.home { --width: 1100px; }
 a { color: #0b4a8f; }
 a:visited { color: #5b3a8c; }
 a:hover { color: #c2410c; }
+.orcid { white-space: nowrap; }
+.orcid img { width: 0.85em; height: 0.85em; margin-right: 0.25em; vertical-align: -0.08em; }
 
 /* top bar */
 nav { background: #0d2b4e; font: 16px/1.4 Arial, Helvetica, sans-serif; }
